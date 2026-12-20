@@ -11,11 +11,18 @@
 - 手动分享截图或文字，将航班和 12306 行程整理成 Google 钱包卡券。可按需开启通知与新截屏识别，首次使用可能需要下载识别模型。
 - 可选的 Google 后台省电、QQ 白名单管理、智慧引擎通知过滤与 Android Auto USB 握手。
 
+## 测试版升级
+
+1.2.0-beta.2 支持按需唤醒、Gmail 推送同步和原生心跳与重连闹钟放行。公开版 beta.1 可直接覆盖。保留用户已保存的排除设置。
+
+如需 FCM 跟随当前 VPN，请新增 Google Play 服务作用域，确认 VPN 已接管该服务，并重新加载系统框架和 Google Play 服务。VPN 内的出口取决于分流规则。未开启 VPN 时允许直连。
+
 ## 作用域
 
 | 主用户作用域 | 功能 |
 | --- | --- |
 | 系统框架 `android` | 系统特性、电源键、输入法、推送、实时更新及后台策略 |
+| Google Play 服务 `com.google.android.gms` | 让 FCM 推送连接跟随当前 VPN |
 | `com.vivo.upslide` | 手势条长按与上下文搜索 |
 | `com.android.systemui` | 实时更新及系统通知显示 |
 | `com.vivo.systemuiplugin` | 原子岛进程中的实时更新资格判断 |
